@@ -16,7 +16,7 @@ The library supports the following Java environments:
 
 - Java 7 (or higher)
 - Android 1.6 (or higher)
-- [Google App Engine](https://github.com/googleapis/google-api-java-client/wiki/OAuth2)
+- [Google App Engine](https://github.com/googleapis/google-api-java-client/wiki/App-Engine)
 
 
 This library is built on top of two common libraries, also built by Google, and also designed to
