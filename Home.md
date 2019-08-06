@@ -18,7 +18,6 @@ The library supports the following Java environments:
 - Android 1.6 (or higher)
 - [Google App Engine](https://github.com/googleapis/google-api-java-client/wiki/App-Engine)
 
-
 This library is built on top of two common libraries, also built by Google, and also designed to
 work with any HTTP service on the web:
 
@@ -26,6 +25,23 @@ work with any HTTP service on the web:
 - [Google OAuth Client Library for Java](https://github.com/googleapis/google-oauth-java-client)
 
 This is an open-source library, and [contributions](https://github.com/googleapis/google-api-java-client/wiki/CONTRIBUTING.md) are welcome.
+
+## Accessing Google APIs
+
+To use Google's Java client libraries to call any Google API, you need two libraries:
+
+- The core Google APIs Client Library for Java (google-api-java-client), which is the generic
+runtime library described here. This library provides functionality common to all APIs, for example
+HTTP transport, error handling, authentication, JSON parsing, media download/upload, and batching.
+- An auto-generated Java library for the API you are accessing, for example
+the [generated Java library for the BigQuery API](https://github.com/google/google-api-java-client-samples/tree/master/bigquery-appengine-sample/src/main/java/com/google/api/client/sample/bigquery/appengine/dashboard).
+These generated libraries include API-specific information such as the root URL, and classes that
+represent entities in the context of the API. These classes are useful for making conversions
+between JSON objects and Java objects.
+
+To find the generated library for a Google API, visit [Google APIs Client Library for Java](https://github.com/googleapis/google-api-java-client-services#supported-google-apis).
+The API-specific Java packages include both the core google-api-java-client and the client-specific
+libraries.
 
 ## Beta Features
 
