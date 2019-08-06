@@ -1,1 +1,1 @@
-Each Google service generates its own client library. You can find the list of libraries [here](https://github.com/googleapis/google-api-java-client-services).
+Each Google service generates its own client library. You can find the list of libraries [here](https://github.com/googleapis/google-api-java-client-services#supported-google-apis).
