@@ -7,16 +7,16 @@ for accessing any HTTP-based API on the web, not just Google APIs.
 
 The library has the following features:
 
- - A powerful [OAuth 2.0](https://developers.google.com/api-client-library/java/google-api-java-client/oauth2) library with a consistent interface.
+ - A powerful [OAuth 2.0](https://github.com/googleapis/google-api-java-client/wiki/OAuth2) library with a consistent interface.
  - Lightweight, efficient XML and JSON data models that support any data schema.
  - Support for [protocol buffers](https://github.com/google/protobuf/).
- - A set of [generated libraries for Google APIs](https://developers.google.com/api-client-library/java/apis/).
+ - A set of [generated libraries for Google APIs](https://github.com/googleapis/google-api-java-client-services/).
 
 The library supports the following Java environments:
 
 - Java 7 (or higher)
 - Android 1.6 (or higher)
-- [Google App Engine](https://developers.google.com/api-client-library/java/google-api-java-client/app-engine)
+- [Google App Engine](https://github.com/googleapis/google-api-java-client/wiki/OAuth2)
 
 
 This library is built on top of two common libraries, also built by Google, and also designed to
